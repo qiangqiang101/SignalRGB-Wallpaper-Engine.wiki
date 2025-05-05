@@ -11,5 +11,9 @@ Open up Wallpaper Engine Settings, General, Windows, Monitor Identification, Cho
 ### Wallpaper settings not update immediately
 The settings will update after a minute or two, you can switch to another wallpaper and back to do a instant reload.
 
+### Dark spots on screen
+![image](https://github.com/user-attachments/assets/d7965b19-d83d-4834-80e6-ce64b4ae3106)
+This issue I can't figure out how to fix yet.
+
 ### SignalRGB kept crashing and restarting in a loop
-Contact me
+Contact me.
