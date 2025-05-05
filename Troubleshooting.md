@@ -16,4 +16,4 @@ The settings will update after a minute or two, you can switch to another wallpa
 This issue I can't figure out how to fix yet.
 
 ### SignalRGB kept crashing and restarting in a loop
-Contact me.
+Press Win+R Open `regedit`, navigate to `Computer\HKEY_CURRENT_USER\Software\WhirlwindFX\SignalRgb\addons\e8875aa08a4c881f6c47c1b656125969`,change  enabled to false (credits to DDoS)
