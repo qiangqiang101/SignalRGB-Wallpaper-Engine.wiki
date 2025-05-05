@@ -17,3 +17,4 @@ This issue I can't figure out how to fix yet.
 
 ### SignalRGB kept crashing and restarting in a loop
 Press Win+R Open `regedit`, navigate to `Computer\HKEY_CURRENT_USER\Software\WhirlwindFX\SignalRgb\addons\e8875aa08a4c881f6c47c1b656125969`,change  enabled to false (credits to DDoS)
+or run this [file](https://github.com/qiangqiang101/SignalRGB-Wallpaper-Engine/raw/refs/heads/main/Disable-SRGB-Wallpaper.reg) (credits to Naitoshedo)
