@@ -13,8 +13,7 @@ The settings will update every 5 seconds after you click OK, you can switch to a
 
 ### Dark spots on screen
 ![image](https://github.com/user-attachments/assets/d7965b19-d83d-4834-80e6-ce64b4ae3106)
-This issue I can't figure out how to fix yet.
+This issue has been resolved in version 1.0.
 
 ### SignalRGB kept crashing and restarting in a loop
-Press Win+R Open `regedit`, navigate to `Computer\HKEY_CURRENT_USER\Software\WhirlwindFX\SignalRgb\addons\e8875aa08a4c881f6c47c1b656125969`,change  enabled to false (credits to DDoS)
-or run this [file](https://github.com/qiangqiang101/SignalRGB-Wallpaper-Engine/raw/refs/heads/main/Disable-SRGB-Wallpaper.reg) (credits to Naitoshedo)
+This issue has been resolved in version 1.0.
