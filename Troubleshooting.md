@@ -8,7 +8,7 @@ Open up Wallpaper Engine Settings, General, Windows, Monitor Identification, Cho
 
 ![image](https://github.com/user-attachments/assets/4e1b92e3-6a59-4423-927c-8afe582d244c)
 
-### Wallpaper settings not update immediately
+### Wallpaper cover image not update immediately
 The settings will update every 5 seconds after you click OK, you can switch to another wallpaper and back to do a instant reload.
 
 ### Dark spots on screen
