@@ -91,6 +91,12 @@ Right click and save image as..
 <tr>
 <td><img src="https://github.com/qiangqiang101/OpenRGB-Wallpaper/raw/master/Wallpaper-Wallpaper/razer9.png?raw=true"></td>
 <td><img src="https://github.com/qiangqiang101/OpenRGB-Wallpaper/raw/master/Wallpaper-Wallpaper/razer-vicecity.png?raw=true"></td>
+<td><img src="https://github.com/qiangqiang101/SignalRGB-Wallpaper-Engine/blob/main/Wallpapers/razer1b.png?raw=true"><a href="https://github.com/qiangqiang101/SignalRGB-Wallpaper-Engine/blob/main/Wallpapers/razer1.png?raw=true">4K</a></td>
+<td><img src="https://github.com/qiangqiang101/SignalRGB-Wallpaper-Engine/blob/main/Wallpapers/razer2b.png?raw=true"><a href="https://github.com/qiangqiang101/SignalRGB-Wallpaper-Engine/blob/main/Wallpapers/razer2.png?raw=true">4K</a></td>
+</tr>
+<tr>
+<td><img src="https://github.com/qiangqiang101/SignalRGB-Wallpaper-Engine/blob/main/Wallpapers/razer3b.png?raw=true"><a href="https://github.com/qiangqiang101/SignalRGB-Wallpaper-Engine/blob/main/Wallpapers/razer3.png?raw=true">4K</a></td>
+<td></td>
 <td></td>
 <td></td>
 </tr>
