@@ -18,9 +18,9 @@ Right click and save image as..
 </tr>
 <tr>
 <td><img src="https://github.com/qiangqiang101/OpenRGB-Wallpaper/raw/master/Wallpaper-Wallpaper/aorus9.png?raw=true"></td>
-<td></td>
-<td></td>
-<td></td>
+<td><img src="https://github.com/qiangqiang101/SignalRGB-Wallpaper-Engine/blob/main/Wallpapers/aorus1b.png?raw=true"><a href="https://github.com/qiangqiang101/SignalRGB-Wallpaper-Engine/blob/main/Wallpapers/aorus1.png?raw=true">4K</a></td>
+<td><img src="https://github.com/qiangqiang101/SignalRGB-Wallpaper-Engine/blob/main/Wallpapers/aorus2b.png?raw=true"><a href="https://github.com/qiangqiang101/SignalRGB-Wallpaper-Engine/blob/main/Wallpapers/aorus2.png?raw=true">4K</a></td>
+<td><img src="https://github.com/qiangqiang101/SignalRGB-Wallpaper-Engine/blob/main/Wallpapers/gigabyte1b.png?raw=true"><a href="https://github.com/qiangqiang101/SignalRGB-Wallpaper-Engine/blob/main/Wallpapers/gigabyte1.png?raw=true">4K</a></td>
 </tr>
 </table>
 
