@@ -7,6 +7,7 @@ Open up Wallpaper Engine Settings, General, Automatic Startup, Start with Window
 Open up Wallpaper Engine Settings, General, Windows, Monitor Identification, Choose either "Device path", "Managed" or "Layout".
 
 ![image](https://github.com/user-attachments/assets/4e1b92e3-6a59-4423-927c-8afe582d244c)
+
 This issue has been resolved in version 1.1.
 
 ### Wallpaper cover image not update immediately
